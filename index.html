@@ -966,6 +966,10 @@
   .vows { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.2rem; margin-top: 2rem; max-width: 1200px; }
   .vow { min-height: 7.5rem; border: 2px dashed rgba(201,169,97,0.45); border-radius: 14px; padding: 1.2rem 1.4rem; opacity: 0;
     font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; color: var(--gk-gold-bright); outline: none; user-select: text; }
+  .vow-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 2.5rem; margin-top: 1.2rem; width: 100%; max-width: 1200px; }
+  .vow-cols h3 { font-family: 'Cormorant Garamond', serif; font-weight: 500; font-size: 1.7rem; color: var(--gk-cream); margin-bottom: .7rem; }
+  .vow-list { display: grid; gap: .55rem; }
+  .vow-list .vow { min-height: 0; padding: .45rem 1.1rem; border-width: 1px; border-radius: 10px; font-size: 1.4rem; line-height: 1.3; }
   .vow:focus { border-color: var(--gk-gold-bright); background: rgba(201,169,97,0.06); color: var(--gk-cream); }
   .slide.active .vow { animation: rise-in .6s ease-out forwards; }
   .slide.active .vow:nth-child(1){animation-delay:.5s} .slide.active .vow:nth-child(2){animation-delay:.6s}
@@ -1339,25 +1343,25 @@
 <p class="lead" style="text-align:center;margin:0 auto;max-width:900px">Och vad gör vi för att den ska hända varje kväll? Vi börjar brett och kokar ner det till ett fåtal beteenden som alla står bakom.</p>
 </section>
 <section class="slide"
-  data-notes="SÅ GÖR VI. Blanda grupperna – sal, bar och kök i varje. Ha lappar, pennor och blädderblock redo. Det underskrivna arket sätts upp i personalutrymmet samma kväll.">
-<div class="eyebrow">Så gör vi</div>
-<h2>Från bild <span class="gold">till beteenden</span></h2>
+  data-notes="SÅ GÖR VI. Börja i målbilden: exklusivt, värmande, en middag som känns som en belöning. För att nå dit behöver vi jobba med vissa beteenden. Alla skriver två saker, en mot varandra och en mot gästerna. Sedan diskuterar vi tillsammans vilka som ska med i målbilden: sex mot varandra och sex mot gäster.">
+<div class="eyebrow">Vår målbild</div>
+<h2 style="max-width:1200px;line-height:1.15">Exklusivt och värmande – en kväll som känns som <span class="gold">en belöning.</span></h2>
+<p class="lead">För att nå dit behöver vi jobba med vissa beteenden.</p>
 <ul class="bullets">
-  <li><strong>14:00 · Själv, 15 min</strong> – skriv på lappar: vad ser, hör och känner gästen en perfekt kväll? Vad gör vi som lag?</li>
-  <li><strong>14:15 · I grupp, 40 min</strong> – lägg ihop lapparna, hitta det som återkommer, välj de tre viktigaste.</li>
-  <li><strong>14:55 · Alla, 40 min</strong> – grupperna presenterar. Vi kokar ner till fem–sex beteenden.</li>
-  <li><strong>15:35 · Överenskommelse, 25 min</strong> – vi läser upp dem högt. Alla skriver under.</li>
+  <li><strong>Alla skriver ner två saker:</strong> en sak vi alltid gör mot varandra och ett beteende vi alltid har mot gäster.</li>
+  <li><strong>Vi diskuterar tillsammans</strong> vilka som ska användas i vår gemensamma målbild.</li>
+  <li><strong>Vi väljer</strong> sex mot varandra och sex mot gäster.</li>
 </ul>
 </section>
 <section class="slide"
-  data-notes="ÖVERENSKOMMELSER. Klicka i en ruta och skriv direkt medan ni pratar – det syns på skärmen. Sex är max, hellre fyra som alla minns. Testa varje förslag: kan man se om någon gör det?">
+  data-notes="ÖVERENSKOMMELSER. Klicka på en rad och skriv direkt medan ni pratar – det syns på skärmen. Sex mot varandra, sex mot gäster. Ladda inte om sidan, då försvinner texten. Testa varje förslag: kan man se om någon gör det?">
 <div class="eyebrow">Våra överenskommelser</div>
 <h2>Vi på <span class="gold">Viktors</span> …</h2>
-<div class="vows">
-  <div class="vow" contenteditable="true">1. </div><div class="vow" contenteditable="true">2. </div><div class="vow" contenteditable="true">3. </div>
-  <div class="vow" contenteditable="true">4. </div><div class="vow" contenteditable="true">5. </div><div class="vow" contenteditable="true">6. </div>
+<div class="vow-cols">
+  <div><h3>… gör alltid så här mot varandra</h3><div class="vow-list"><div class="vow" contenteditable="true">1. </div><div class="vow" contenteditable="true">2. </div><div class="vow" contenteditable="true">3. </div><div class="vow" contenteditable="true">4. </div><div class="vow" contenteditable="true">5. </div><div class="vow" contenteditable="true">6. </div></div></div>
+  <div><h3>… gör alltid så här mot gäster</h3><div class="vow-list"><div class="vow" contenteditable="true">1. </div><div class="vow" contenteditable="true">2. </div><div class="vow" contenteditable="true">3. </div><div class="vow" contenteditable="true">4. </div><div class="vow" contenteditable="true">5. </div><div class="vow" contenteditable="true">6. </div></div></div>
 </div>
-<p class="fadein-late" style="margin-top:1.8rem;font-style:italic">Ett bra beteende syns, går att göra från första kvällen och är kort nog att minnas. Ex: ”Vi hälsar på varje gäst inom 30 sekunder.”</p>
+<p class="fadein-late" style="margin-top:1.2rem;font-style:italic">Ett bra beteende syns, går att göra från första kvällen och är kort nog att minnas. Ex: ”Vi hälsar på varje gäst inom 30 sekunder.”</p>
 </section>
 <section class="slide title-slide"
   data-notes="AVSLUT. Bygg upp till sista raden. Tacka för två bra dagar. Säg vad som händer nu: rast och vinprovning, och i morgon – onsdag den 16:e – öppnar vi.">
